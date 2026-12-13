@@ -1,0 +1,7 @@
+{
+  "name": "anderson-sign",
+  "private": true,
+  "description": "Builds the print-ready yard sign (PDF + PNG) from sign.config.json",
+  "scripts": { "build": "node build-sign.js", "final": "node build-sign.js --final" },
+  "dependencies": { "qrcode": "^1.5.4" }
+}

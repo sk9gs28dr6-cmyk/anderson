@@ -1,0 +1,14 @@
+{
+  "_comment": "Edit these, then run `npm run final`. Anything containing TBD or 555 is treated as a placeholder.",
+  "url": "https://SITE-URL-TBD.example/",
+  "phone": "(702) 555-0123",
+  "headline": "FOR SALE",
+  "feature": "WITH WATER RIGHTS",
+  "subline": "Acreage · Logandale · By Owner",
+  "qrCaption": "Scan for photos, price & details",
+  "widthIn": 24,
+  "heightIn": 18,
+  "bleedIn": 0.125,
+  "dpi": 300,
+  "qrSizeIn": 6.2
+}
