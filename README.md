@@ -16,7 +16,7 @@ Each concept is a single self-contained HTML file. Open it in a browser to view 
 **Filling in placeholders.** Every placeholder is wrapped in `<mark>…</mark>` and shows as yellow highlight. Replace the text and remove the `<mark>` tags. Search `site/index.html` for `LAUNCH:` to find the things to change before going live:
 - delete the "Draft" banner and the `noindex` meta tag,
 - phone number (`tel:+15555550100` appears twice) and email (`you@example.com`),
-- contact form: create a free form at formspree.io and replace `FORM_ID`; the form stays hidden until then,
+- contact form: sends to happyandysfarm@gmail.com through FormSubmit (free, no account). The first message triggers an activation email to that inbox; click the link once. FormSubmit shows a captcha to senders to block spam,
 - photos go in `site/images/`, then swap each gray `div.photo` for an `<img>`,
 - PDFs (water rights certificate, state abstract, parcel map, disclosure) can go in `site/docs/` and be linked from the Documents list.
 

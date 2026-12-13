@@ -96,12 +96,17 @@
       <a class="btn" href="tel:+15555550100">Call or text <mark>(555) 555-0100</mark></a>
       <p class="small">Or email <a href="mailto:you@example.com"><mark>you@example.com</mark></a>. Showings by appointment. Sold by the owner.</p>
 
-      <!-- Contact form. Create a free form at formspree.io, then replace FORM_ID below.
-           Until then the form stays hidden and only the phone and email show. -->
-      <form id="form" action="https://formspree.io/f/FORM_ID" method="POST" hidden>
+      <!-- Contact form. Sends to the owner's inbox through FormSubmit (formsubmit.co, free, no account).
+           The very first message sent triggers a one-time "activate form" email to that inbox; click it.
+           After activating, FormSubmit offers a random alias you can swap in for the address below to keep it out of the page source. -->
+      <h2 class="formh">Send a message</h2>
+      <form action="https://formsubmit.co/happyandysfarm@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Logandale property: new message from the listing site">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Phone or email<input name="contact" required></label>
-        <label>Message<textarea name="message"></textarea></label>
+        <label>Message<textarea name="message" required></textarea></label>
         <button class="send" type="submit">Send message</button>
       </form>
     </div>
@@ -115,10 +120,5 @@
 
 <div class="mbar"><a class="btn" href="tel:+15555550100">Call or text to see the property</a></div>
 
-<script>
-// Show the contact form only once a real Formspree ID is in place.
-var f = document.getElementById('form');
-if (f && f.action.indexOf('FORM_ID') === -1) f.hidden = false;
-</script>
 </body>
 </html>

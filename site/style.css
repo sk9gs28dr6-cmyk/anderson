@@ -45,6 +45,8 @@ td:last-child{text-align:right;padding-left:12px}
 label{display:block;font-size:14px;margin-top:12px}
 input,textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;font:inherit;margin-top:4px}
 textarea{height:80px}
+.formh{font-size:16px;margin:24px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.hp{position:absolute;left:-9999px}
 .send{margin-top:12px;background:none;border:1px solid var(--ink);padding:11px;width:100%;font:inherit;font-weight:600;border-radius:4px;color:var(--ink)}
 .foot{font-size:13px;color:var(--muted);padding-top:32px;padding-bottom:24px}
 
