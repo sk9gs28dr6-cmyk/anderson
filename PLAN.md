@@ -1,5 +1,7 @@
 # For-Sale-By-Owner Marketing Plan
 
+> **Note (Dec 2026):** this plan was written before we knew the property is vacant land sold with water shares. See `STATUS.md` for the current plan; the hosting, domain and phone sections here still apply.
+
 Goal: the highest sale price, as many qualified buyers as possible, and a clean, professional presentation.
 
 ## 0. Decide this first: FSBO only, or FSBO plus a flat-fee MLS listing?
